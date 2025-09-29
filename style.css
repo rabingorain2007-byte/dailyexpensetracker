@@ -1,0 +1,160 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    transition: background 0.3s, color 0.3s;
+}
+
+header {
+    background: #4caf50;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+header button {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background: #fff;
+    color: #4caf50;
+    font-weight: bold;
+}
+
+main {
+    margin: 1rem;
+}
+
+.add-expense,
+.budget-section,
+.expense-list,
+.dashboard,
+.chart-section,
+.monthly-expense-graph,
+.history-section {
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s, color 0.3s;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+input,
+select,
+button {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input::placeholder {
+    color: #aaa;
+    /* light placeholder color */
+}
+
+select option[value=""] {
+    color: #aaa;
+    /* light placeholder color for select */
+}
+
+button {
+    background: #4caf50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card {
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background: #121212;
+    color: #ddd;
+}
+
+body.dark-mode header {
+    background: #1e1e1e;
+    color: #fff;
+}
+
+body.dark-mode .add-expense,
+body.dark-mode .budget-section,
+body.dark-mode .expense-list,
+body.dark-mode .dashboard,
+body.dark-mode .chart-section,
+body.dark-mode .monthly-expense-graph,
+body.dark-mode .history-section {
+    background: #1e1e1e;
+    color: #ddd;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background: #333;
+    color: #fff;
+    border: 1px solid #555;
+}
+
+body.dark-mode button {
+    background: #4caf50;
+    color: white;
+}
+
+/* History Delete Button */
+.history-section button {
+    background: #f44336 !important;
+    color: white !important;
+    border: none !important;
+    padding: 2px 6px;
+    border-radius: 5px;
+    cursor: pointer;
+}
